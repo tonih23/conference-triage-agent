@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+conference_agent/.env
+data/sessions.db
+data/chroma_db/
+.DS_Store
+*.log
